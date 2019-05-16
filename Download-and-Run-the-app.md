@@ -59,8 +59,8 @@ In "application.yml" is necessary setup data to mailer. In this project is used 
     $ rails db:create
     $ rails db:migrate
     $ rails db:seed
-    $ rails db:seed:cities
-    $ rails db:seed:institutions
+    $ rails db:seeds:cities
+    $ rails db:seeds:institutions
 
 #### 9. Run the application
 
