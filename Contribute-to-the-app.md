@@ -55,6 +55,16 @@ Define a name that reminds what you are developing.
 
     $ bundle exec rspec
 
+**4. Run the commands to check the code quality.**
+
+Ruby code:
+    
+    $ rubocop
+
+JS code:
+    
+    $ yarn run lint
+
 ## Sending Pull Request
 Pull Request (PR) is used after developing to send a request to add contribution in the main repository. 
 
