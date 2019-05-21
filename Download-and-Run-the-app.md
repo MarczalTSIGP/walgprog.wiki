@@ -11,6 +11,7 @@ Firstly install these packages:
 * postgresql
 * postgresql-contrib
 * imagemagick
+* yarn
 
 Now install bundler and rails gems using the commands below:
 
