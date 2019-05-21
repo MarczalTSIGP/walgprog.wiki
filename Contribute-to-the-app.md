@@ -55,7 +55,7 @@ Define a name that reminds what you are developing.
 
     $ bundle exec rspec
 
-**4. Run the commands to check the code quality.**
+**5. Run the commands to check the code quality.**
 
 Ruby code:
     
