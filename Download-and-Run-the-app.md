@@ -37,6 +37,10 @@ Install ruby gems:
 
     $ bundle install
 
+Install js packages:
+
+    $ yarn install
+
 #### 6. Setup postgres
 Create a file **"application.yml"** using the example **"application.yml.example"**:
 
