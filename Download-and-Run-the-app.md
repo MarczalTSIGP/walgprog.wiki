@@ -20,8 +20,8 @@ Now install bundler and rails gems using the commands below:
 #### 2. Create a new folder and access it:
 Use the commands below to create and access the new folder:
 
-    $ mkdir Workspace
-    $ cd Workspace
+    $ mkdir workspace
+    $ cd workspace
 
 #### 3. Clone the project
 Clone the walgprog project:
